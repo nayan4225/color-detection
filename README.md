@@ -12,7 +12,7 @@ Python, OpenCV, Matplotlib
 
 ## Data
 - Color list: 13 colors with their RGB values, defined in the code
-- Photo source: (Downloaded from the internet)
+- Photo source: Downloaded from the internet
 
 ## Method
 1. Resized the photo
